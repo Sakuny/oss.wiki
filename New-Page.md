@@ -1,5 +1,7 @@
 위키 페이지 테스트
 
+![내 그림](https://github.com/Sakuny/oss/raw/master/zxcv.png)
+
 # 첫번째 단계
 
 ## 두번째 단계
