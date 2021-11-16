@@ -7,6 +7,9 @@
 1. 1번 항목
 2. 2번 항목
 
+`printf("Hello world");`
+`printf("Hello world2");`
+
 
 # 첫번째 단계
 
